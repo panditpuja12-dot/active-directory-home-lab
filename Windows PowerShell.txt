@@ -1,0 +1,147 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git status
+fatal: not a git repository (or any of the parent directories): .git
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git --version
+git version 2.31.0.windows.1
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> dir
+
+
+    Directory: C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---l        27/11/2026  12:28 pm           2598 active-directory-home-lab.txt
+-a---l        26/11/2026   8:45 pm         321837 Screenshot (28).png
+-a---l        26/11/2026   8:49 pm         320398 Screenshot (29).png
+-a---l        26/11/2026  11:08 pm         377457 Screenshot (30).png
+-a---l        26/11/2026  11:22 pm         277426 Screenshot (31).png
+-a---l        26/11/2026  11:55 pm         245609 Screenshot (32).png
+
+
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git init
+Initialized empty Git repository in C:/Users/admin/OneDrive/Pictures/Screenshots/active-directory-home-lab/.git/
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Screenshot (28).png
+        Screenshot (29).png
+        Screenshot (30).png
+        Screenshot (31).png
+        Screenshot (32).png
+        active-directory-home-lab.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git add .
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Screenshot (28).png
+        new file:   Screenshot (29).png
+        new file:   Screenshot (30).png
+        new file:   Screenshot (31).png
+        new file:   Screenshot (32).png
+        new file:   active-directory-home-lab.txt
+
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git commit -m "first initial commit"
+[master (root-commit) 18d99a6] first initial commit
+ 6 files changed, 53 insertions(+)
+ create mode 100644 Screenshot (28).png
+ create mode 100644 Screenshot (29).png
+ create mode 100644 Screenshot (30).png
+ create mode 100644 Screenshot (31).png
+ create mode 100644 Screenshot (32).png
+ create mode 100644 active-directory-home-lab.txt
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git branch
+* master
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git branch -M main
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git branch
+* main
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git remote -v
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git remote push -u origin https://github.com/panditpuja12-dot/active-directory-home-lab.git
+error: Unknown subcommand: push
+usage: git remote [-v | --verbose]
+   or: git remote add [-t <branch>] [-m <master>] [-f] [--tags | --no-tags] [--mirror=<fetch|push>] <name> <url>
+   or: git remote rename <old> <new>
+   or: git remote remove <name>
+   or: git remote set-head <name> (-a | --auto | -d | --delete | <branch>)
+   or: git remote [-v | --verbose] show [-n] <name>
+   or: git remote prune [-n | --dry-run] <name>
+   or: git remote [-v | --verbose] update [-p | --prune] [(<group> | <remote>)...]
+   or: git remote set-branches [--add] <name> <branch>...
+   or: git remote get-url [--push] [--all] <name>
+   or: git remote set-url [--push] <name> <newurl> [<oldurl>]
+   or: git remote set-url --add <name> <newurl>
+   or: git remote set-url --delete <name> <url>
+
+    -v, --verbose         be verbose; must be placed before a subcommand
+
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git remote -u origin push https://github.com/panditpuja12-dot/active-directory-home-lab.git
+error: unknown switch `u'
+usage: git remote [-v | --verbose]
+   or: git remote add [-t <branch>] [-m <master>] [-f] [--tags | --no-tags] [--mirror=<fetch|push>] <name> <url>
+   or: git remote rename <old> <new>
+   or: git remote remove <name>
+   or: git remote set-head <name> (-a | --auto | -d | --delete | <branch>)
+   or: git remote [-v | --verbose] show [-n] <name>
+   or: git remote prune [-n | --dry-run] <name>
+   or: git remote [-v | --verbose] update [-p | --prune] [(<group> | <remote>)...]
+   or: git remote set-branches [--add] <name> <branch>...
+   or: git remote get-url [--push] [--all] <name>
+   or: git remote set-url [--push] <name> <newurl> [<oldurl>]
+   or: git remote set-url --add <name> <newurl>
+   or: git remote set-url --delete <name> <url>
+
+    -v, --verbose         be verbose; must be placed before a subcommand
+
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git remote add origin https://github.com/panditpuja12-dot/active-directory-home-lab.git
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git push -u origin main
+To https://github.com/panditpuja12-dot/active-directory-home-lab.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/panditpuja12-dot/active-directory-home-lab.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git remote -v
+origin  https://github.com/panditpuja12-dot/active-directory-home-lab.git (fetch)
+origin  https://github.com/panditpuja12-dot/active-directory-home-lab.git (push)
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git branch
+* main
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git pull origin main --allow-unrelated-histories
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 872 bytes | 32.00 KiB/s, done.
+From https://github.com/panditpuja12-dot/active-directory-home-lab
+ * branch            main       -> FETCH_HEAD
+ * [new branch]      main       -> origin/main
+Merge made by the 'recursive' strategy.
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git push origin main
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (10/10), done.
+Writing objects: 100% (10/10), 1.42 MiB | 2.26 MiB/s, done.
+Total 10 (delta 1), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/panditpuja12-dot/active-directory-home-lab.git
+   886cb18..112a5b8  main -> main
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab> git status
+On branch main
+nothing to commit, working tree clean
+PS C:\Users\admin\OneDrive\Pictures\Screenshots\active-directory-home-lab>
