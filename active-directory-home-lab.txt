@@ -51,3 +51,9 @@ Active Directory Home Lab | VirtualBox, Windows Server 2022, Windows 10, DNS, Ac
 • Configured and troubleshot NAT and Host-Only networking between virtual machines. 
 • Performed connectivity testing and DNS troubleshooting using ipconfig, ping, and nslookup. 
 • Developed practical skills in Windows administration, identity management, authentication, and client-server infrastructure.
+
+=======================27/11/2026=============
+✅ Built an Active Directory lab
+ ✅ Joined CLIENT01 to the domain
+ ✅ Created a GitHub repository
+ ✅ Pushed your work to GitHub
